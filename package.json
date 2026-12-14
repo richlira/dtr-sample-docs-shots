@@ -1,0 +1,1 @@
+{ "name": "dtr-sample-docs-shots", "private": true, "type": "module", "scripts": { "shots": "node shots.mjs" }, "dependencies": { "playwright": "^1" } }
